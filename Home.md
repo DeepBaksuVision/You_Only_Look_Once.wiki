@@ -1,5 +1,4 @@
-Welcome to the YOLOv1 wiki!
+# Object Detection 바닥부터 이해하기 프로젝트
 
-- [2018 08 31 회의](https://github.com/DeepBaksuVision/YOLOv1/wiki/2018-08-31-%ED%9A%8C%EC%9D%98)
+해당 프로젝트는 [딥러닝을 공부하는 청년백수 모임](https://www.facebook.com/groups/DeepLearningForAllBakSu/?ref=br_rs)에서 [이재원](https://www.facebook.com/visionNoob?ref=br_rs), [황동현](https://www.facebook.com/profile.php?id=100011640813154)진행하는 사이드 프로젝트입니다.
 
-- ### [코딩 컨벤션 for python & pytorch 조사](https://github.com/DeepBaksuVision/YOLOv1/wiki/coding-convention-%EC%A1%B0%EC%82%AC)
