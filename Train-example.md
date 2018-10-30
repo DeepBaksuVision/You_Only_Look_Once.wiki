@@ -1,0 +1,1 @@
+train.py --data_path H:/5_class_500_balance/_class_balance --class_path J:/git_projects/YOLOv1/names/5class.names --num_class 5
